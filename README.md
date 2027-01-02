@@ -1,6 +1,6 @@
 # 星标导航
 
-把 271 个 GitHub 星标仓库按用途分成 14 类，每个仓库配一句中文说明，方便按需要查找。
+把 308 个 GitHub 星标仓库按用途分成 14 类，每个仓库配一句中文说明，方便按需要查找。
 
 - 在 GitHub 网页查看分类星标：<https://github.com/stars/Ttxiaoshu/lists>
 - 本仓库是这些仓库的文字版导航；GitHub 界面里的 **Stars → Lists** 能看到同样分类。
@@ -9,22 +9,22 @@
 
 | 分类 | 数量 | GitHub List |
 | --- | --- | --- |
-| 学习与科研 | 51 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%A7%91%E7%A0%94) |
-| AI 与 Agent | 37 | [打开](https://github.com/stars/Ttxiaoshu/lists/ai-%E4%B8%8E-agent) |
-| 视频剪辑与创作 | 30 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91%E4%B8%8E%E5%88%9B%E4%BD%9C) |
-| 手机与电脑工具 | 26 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E6%89%8B%E6%9C%BA%E4%B8%8E%E7%94%B5%E8%84%91%E5%B7%A5%E5%85%B7) |
-| 设计与 PPT 绘图 | 24 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E8%AE%BE%E8%AE%A1%E4%B8%8E-ppt-%E7%BB%98%E5%9B%BE) |
-| 游戏与 3D | 20 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E6%B8%B8%E6%88%8F%E4%B8%8E-3d) |
+| 学习与科研 | 61 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%A7%91%E7%A0%94) |
+| AI 与 Agent | 44 | [打开](https://github.com/stars/Ttxiaoshu/lists/ai-%E4%B8%8E-agent) |
+| 视频剪辑与创作 | 35 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91%E4%B8%8E%E5%88%9B%E4%BD%9C) |
+| 手机与电脑工具 | 27 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E6%89%8B%E6%9C%BA%E4%B8%8E%E7%94%B5%E8%84%91%E5%B7%A5%E5%85%B7) |
+| 设计与 PPT 绘图 | 28 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E8%AE%BE%E8%AE%A1%E4%B8%8E-ppt-%E7%BB%98%E5%9B%BE) |
+| 游戏与 3D | 21 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E6%B8%B8%E6%88%8F%E4%B8%8E-3d) |
 | 编程开发 | 19 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91) |
-| 影视音乐娱乐 | 15 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%BD%B1%E8%A7%86%E9%9F%B3%E4%B9%90%E5%A8%B1%E4%B9%90) |
-| 网络与代理 | 11 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BB%A3%E7%90%86) |
+| 影视音乐娱乐 | 16 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%BD%B1%E8%A7%86%E9%9F%B3%E4%B9%90%E5%A8%B1%E4%B9%90) |
+| 网络与代理 | 14 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E7%BD%91%E7%BB%9C%E4%B8%8E%E4%BB%A3%E7%90%86) |
 | 资源清单与导航 | 11 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E8%B5%84%E6%BA%90%E6%B8%85%E5%8D%95%E4%B8%8E%E5%AF%BC%E8%88%AA) |
-| 金融与副业 | 10 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E9%87%91%E8%9E%8D%E4%B8%8E%E5%89%AF%E4%B8%9A) |
-| 生活与健康 | 10 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E7%94%9F%E6%B4%BB%E4%B8%8E%E5%81%A5%E5%BA%B7) |
-| 写作与内容创作 | 4 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%86%99%E4%BD%9C%E4%B8%8E%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C) |
-| 中医玄学与情感 | 3 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E4%B8%AD%E5%8C%BB%E7%8E%84%E5%AD%A6%E4%B8%8E%E6%83%85%E6%84%9F) |
+| 金融与副业 | 11 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E9%87%91%E8%9E%8D%E4%B8%8E%E5%89%AF%E4%B8%9A) |
+| 生活与健康 | 11 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E7%94%9F%E6%B4%BB%E4%B8%8E%E5%81%A5%E5%BA%B7) |
+| 写作与内容创作 | 5 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E5%86%99%E4%BD%9C%E4%B8%8E%E5%86%85%E5%AE%B9%E5%88%9B%E4%BD%9C) |
+| 中医玄学与情感 | 5 | [打开](https://github.com/stars/Ttxiaoshu/lists/%E4%B8%AD%E5%8C%BB%E7%8E%84%E5%AD%A6%E4%B8%8E%E6%83%85%E6%84%9F) |
 
-## 学习与科研（51）
+## 学习与科研（61）
 
 - [byoungd/up](<https://github.com/byoungd/up>) — 中英双语终身学习指南（英语、AI 协作、项目成长）。（JavaScript · ★ 71,492）
 - [deusyu/translate-book](<https://github.com/deusyu/translate-book>) — 用并行子代理把整本书翻译成任意语言的 Agent Skill。（Python · ★ 2,583）
@@ -77,8 +77,18 @@
 - [sdcsdvsdvsdcs/your-most-loyal-study-buddy](<https://github.com/sdcsdvsdvsdcs/your-most-loyal-study-buddy>) — 理工科期末突击辅导老师 AI Agent Skill。（★ 18）
 - [zjmdong/studypal](<https://github.com/zjmdong/studypal>) — 会看纸面的多模态 AI 学习伙伴：指着纸面某步提问，给分步提示。（Rust · ★ 187）
 - [hang-jin/editaplot](<https://github.com/hang-jin/editaplot>) — 用 Codex 与本地 Origin 做 AI 引导、可编辑的科研配图。（Python · ★ 1,609）
+- [xiaolai/the-craft-of-selfteaching](<https://github.com/xiaolai/the-craft-of-selfteaching>) — 李笑来《自学是门手艺》开源教材。（Jupyter Notebook · ★ 19,724）
+- [zarockfat/zhanggungun-ai-course](<https://github.com/zarockfat/zhanggungun-ai-course>) — 张滚滚的 AI 技能树：107 集免费中文动画课，8 个学习阶段，附讲稿、字幕、练习和源码。（HTML · ★ 395）
+- [ZeKaiNie/universal-examprep-skill](<https://github.com/ZeKaiNie/universal-examprep-skill>) — Exam Cram Coach：跨会话记忆、讲义溯源防幻觉的极速备考教练。（Python · ★ 757）
+- [lilinji/English](<https://github.com/lilinji/English>) — 学习英语的一个小站。（★ 2,388）
+- [o-Sakurajimamai-o/cet-practice](<https://github.com/o-Sakurajimamai-o/cet-practice>) — 英语研习室：四六级、考研历年真题本地在线练习。（Python · ★ 641）
+- [qizhitang/xiaozhi-skills](<https://github.com/qizhitang/xiaozhi-skills>) — 小智伴学系列 Skill。（JavaScript · ★ 156）
+- [alphaXiv/OpenResearch](<https://github.com/alphaXiv/OpenResearch>) — 把编程 Agent 变成科研 Agent 的研究工具。（Rust · ★ 9,957）
+- [wy51ai/edulab](<https://github.com/wy51ai/edulab>) — 把学科问题变成互动课件网页和配音讲解视频的教育 Skill 合集。（JavaScript · ★ 2,830）
+- [yvoronoy/awesome-english](<https://github.com/yvoronoy/awesome-english>) — 英语学习者资源 Awesome 合集。（HTML · ★ 5,233）
+- [SenmuuuuW/dsh-Grind](<https://github.com/SenmuuuuW/dsh-Grind>) — DSH-Grind：DeepSeek Harness 的白板导师，没懂的地方圈住就能问。（TypeScript · ★ 1,425）
 
-## AI 与 Agent（37）
+## AI 与 Agent（44）
 
 - [QuantumNous/new-api](<https://github.com/QuantumNous/new-api>) — 开源 AI 网关，把 OpenAI、Claude、Gemini 等模型统一成一套可计费的接口。（Go · ★ 53,571）
 - [lymvista/DeskDive](<https://github.com/lymvista/DeskDive>) — 16MB 的桌面屏幕读取助手，可接 DeepSeek、Gemini、Ollama 等模型。（Rust · ★ 89）
@@ -117,8 +127,15 @@
 - [titanwings/distilly](<https://github.com/titanwings/distilly>) — 把人的思维蒸馏成可复用的 Agent/Bot Skill（原同事 Skill）。（Python · ★ 27,459）
 - [yetone/alma](<https://github.com/yetone/alma>) — AI Agent harness 与 herdr 的跨平台 GUI 客户端（macOS/Windows/Linux/手机）。（Go · ★ 6,538）
 - [zzyzuoyi-lab/Personal-Memory-V3](<https://github.com/zzyzuoyi-lab/Personal-Memory-V3>) — 个人长期记忆 V3：用私有仓库存可追溯记忆，支持 ChatGPT 指令与 MCP 检索。（Python · ★ 17）
+- [erick-hj010/muse-self-guide](<https://github.com/erick-hj010/muse-self-guide>) — 把 Muse 用成班子：一键技能盘点、逐个问确认、落地配置并推荐可选技能，每日自升级等审核。（★ 320）
+- [web-infra-dev/midscene](<https://github.com/web-infra-dev/midscene>) — 用自然语言像用户一样操作界面，做端到端 UI 测试的 Agent 工具。（TypeScript · ★ 16,233）
+- [poteto/noodle](<https://github.com/poteto/noodle>) — 用技能编排 Agent 的开源工具。（Go · ★ 4,897）
+- [togg53192-cmd/jailbreaks](<https://github.com/togg53192-cmd/jailbreaks>) — 前沿/开源模型的系统提示词、人格锁定与 Agent 操作规范合集（68 条提示词）。（★ 33,895）
+- [cursor/plugins](<https://github.com/cursor/plugins>) — Cursor 插件规范与官方插件。（TypeScript · ★ 34,566）
+- [bytedance/deer-flow](<https://github.com/bytedance/deer-flow>) — 开源长时程 SuperAgent harness：调研、编程、创作，带沙箱、记忆、工具、技能与消息网关。（Python · ★ 88,673）
+- [usezoes/zoes](<https://github.com/usezoes/zoes>) — 用 Rust 写的原生 ADE，在同一个开源工作台编排 Claude Code、Codex、Cursor、OpenCode 等 Agent。（Rust · ★ 615）
 
-## 视频剪辑与创作（30）
+## 视频剪辑与创作（35）
 
 - [harry0703/MoneyPrinterTurbo](<https://github.com/harry0703/MoneyPrinterTurbo>) — 输入主题或关键词，一键生成高清短视频。（Python · ★ 149,300）
 - [zai-org/CogVideo](<https://github.com/zai-org/CogVideo>) — 文本/图片生成视频的开源模型 CogVideoX。（Python · ★ 13,385）
@@ -150,8 +167,13 @@
 - [lipku/LiveTalking](<https://github.com/lipku/LiveTalking>) — 实时交互式流媒体数字人。（Python · ★ 12,222）
 - [locraftapp/locavatar](<https://github.com/locraftapp/locavatar>) — 本地实时 AI 数字人，支持 Linux/Windows/macOS。（C++ · ★ 718）
 - [nexu-io/opentv](<https://github.com/nexu-io/opentv>) — 开源短视频/漫剧工厂：200+ 爆款模板、一键 remix，可接 20+ 编码 Agent。（TypeScript · ★ 2,678）
+- [liangdabiao/whiteboard-teacher-video-motion](<https://github.com/liangdabiao/whiteboard-teacher-video-motion>) — 独立可用的手绘讲解视频 Skill：AI 原生 SVG 矢量图解逐笔生长 + 拆帧微动效，接确定性时间轴。（Python · ★ 70）
+- [lonely-dance-lab/digital-human-real-skill](<https://github.com/lonely-dance-lab/digital-human-real-skill>) — 让数字人像真人说话：首帧图 + 分镜脚本 + 视频模型一镜到底直出的提示词配方。（★ 141）
+- [Misakago/langcore-live2d-studio](<https://github.com/Misakago/langcore-live2d-studio>) — LangCore Live2D Studio：开源 WebGL2 动画与本地面部捕捉工作台。（TypeScript · ★ 4,354）
+- [0xsline/OpenChatCut](<https://github.com/0xsline/OpenChatCut>) — 开源、本地优先的对话式 AI 视频剪辑器，带专业多轨时间线、Agent Skills 与 Remotion 渲染。（TypeScript · ★ 3,975）
+- [Leonxlnx/cinetic](<https://github.com/Leonxlnx/cinetic>) — 用代码生成电影感发布片与动态设计的 Agent 工具。（TypeScript · ★ 17,434）
 
-## 手机与电脑工具（26）
+## 手机与电脑工具（27）
 
 - [nitheeshdr/getfoss](<https://github.com/nitheeshdr/getfoss>) — 商店风格的开源软件目录（Android/iOS/Windows/macOS/Linux）。（TypeScript · ★ 1,234）
 - [wquguru/cicada](<https://github.com/wquguru/cicada>) — 会议/直播实时字幕、同传与 AI 纪要（支持 Android）。（Swift · ★ 4,654）
@@ -166,7 +188,6 @@
 - [librepods-org/librepods](<https://github.com/librepods-org/librepods>) — 让 AirPods 脱离苹果生态使用。（Kotlin · ★ 31,283）
 - [komi-store/komi-store](<https://github.com/komi-store/komi-store>) — 开发者应用商店（GitHub/Codeberg/Forgejo 发布）。（Kotlin · ★ 24,993）
 - [alejandrobujan/tendedero](<https://github.com/alejandrobujan/tendedero>) — macOS 截图/剪贴板悬挂整理小工具。（Swift · ★ 3,610）
-- [Droid-Deck/DroidDeck](<https://github.com/Droid-Deck/DroidDeck>) — 把 SteamOS 体验带到 Android。（Kotlin · ★ 24,932）
 - [pengchujin/aerial-tv](<https://github.com/pengchujin/aerial-tv>) — 国产电视的类 tvOS 开源桌面。（Kotlin · ★ 14,843）
 - [massgravel/Microsoft-Activation-Scripts](<https://github.com/massgravel/Microsoft-Activation-Scripts>) — Windows/Office 开源激活脚本。（Batchfile · ★ 203,435）
 - [Gathin23/cleanyourtv](<https://github.com/Gathin23/cleanyourtv>) — 无线为 Android/Google TV 去臃肿，改造成 Apple TV 风格。（Python · ★ 65,013）
@@ -179,8 +200,10 @@
 - [NExind/CursorSwarm](<https://github.com/NExind/CursorSwarm>) — Windows 桌面鼠标指针特效工具：光标集群、镜像移动与自定义预设。（Python · ★ 38）
 - [YiDiandianBL/YourPuppy](<https://github.com/YiDiandianBL/YourPuppy>) — 可自托管的 Android 陪伴小 App：主人与小狗双角色，聊天、动态、金币商店。（TypeScript · ★ 20）
 - [everettjf/PocketNT](<https://github.com/everettjf/PocketNT>) — 在 Android 上原生运行 Windows on ARM64 程序的用户态 NT 内核（无虚拟机/无转译）。（C++ · ★ 999）
+- [rddmwmddr/android-ad-cleaner](<https://github.com/rddmwmddr/android-ad-cleaner>) — 关闭国产安卓系统里的广告、热搜、资讯推荐和营销推送，免 root、可还原，支持 AI 智能体一键执行。（Python · ★ 10,220）
+- [vladelaina/BongoCat](<https://github.com/vladelaina/BongoCat>) — 桌面 BongoCat 小猫挂件，敲键盘、点鼠标时跟着动。（C · ★ 4,512）
 
-## 设计与 PPT 绘图（24）
+## 设计与 PPT 绘图（28）
 
 - [op7418/guizang-ppt-skill](<https://github.com/op7418/guizang-ppt-skill>) — 归藏 PPT Skill：生成杂志感/瑞士风 HTML 演示文稿。（HTML · ★ 31,368）
 - [tt-a1i/archify](<https://github.com/tt-a1i/archify>) — 把想法/代码库变成交互式图表或一页纸答案的 Skill。（JavaScript · ★ 111,009）
@@ -206,8 +229,12 @@
 - [wzc520pyfm/open-intelligent-ui](<https://github.com/wzc520pyfm/open-intelligent-ui>) — 不依赖组件目录的生成式 UI：模型基于 UI SDK 与 DESIGN.md 直接生成页面。（TypeScript · ★ 1,597）
 - [museaigen/awesome-muse-prompts](<https://github.com/museaigen/awesome-muse-prompts>) — 精选 Muse 图像与视频 AI 提示词，带预览、来源与 JSON 数据集。（★ 2,112）
 - [zzyzuoyi-lab/zuvo-studio-public](<https://github.com/zzyzuoyi-lab/zuvo-studio-public>) — 开源 AI PPT 编辑器，可逐页排版、框选改稿、编排动画并导入导出 PPTX。（JavaScript · ★ 47）
+- [yemount/pose-animator](<https://github.com/yemount/pose-animator>) — 把 2D 矢量插画按 PoseNet/FaceMesh 识别结果实时做骨骼动画（TensorFlow.js）。（JavaScript · ★ 8,862）
+- [Return7-T/wechat-hongbao](<https://github.com/Return7-T/wechat-hongbao>) — 微信异形红包封面与挂件设计 Skill，支持本地试排、素材校验与打包，附 19 套示例。（HTML · ★ 253）
+- [xikhar/papercraft](<https://github.com/xikhar/papercraft>) — 做手作纸艺风游戏、互动场景、网页与动画的 Agent Skill。（JavaScript · ★ 5,750）
+- [tw93/Kami](<https://github.com/tw93/Kami>) — 让 AI Agent 导出 PDF、PNG 与可编辑 PowerPoint 的排版规则和模板。（HTML · ★ 13,390）
 
-## 游戏与 3D（20）
+## 游戏与 3D（21）
 
 - [tangency-labs/solidcraft](<https://github.com/tangency-labs/solidcraft>) — 纯 Rust 开源参数化 3D CAD 应用（桌面/Web/MCP）。（Rust · ★ 21,762）
 - [naver-ai/seoul-world-model-2](<https://github.com/naver-ai/seoul-world-model-2>) — 首尔城市级 Agent 模拟项目。（★ 164）
@@ -229,6 +256,7 @@
 - [luanti-org/luanti](<https://github.com/luanti-org/luanti>) — Luanti（原 Minetest）开源体素游戏/模组平台。（C++ · ★ 13,986）
 - [earthtojake/text-to-cad](<https://github.com/earthtojake/text-to-cad>) — 用 AI 设计实体产品的文生 CAD 工具。（Python · ★ 28,858）
 - [google/GNM](<https://github.com/google/GNM>) — 开放的三维人体参数化模型与感知栈，首先是 GNM Head。（Python · ★ 10,372）
+- [yuankui/wordrush](<https://github.com/yuankui/wordrush>) — 单词斩怪大作战 Word Rush：边打怪边背英语/日语单词的 3D 游戏。（★ 266）
 
 ## 编程开发（19）
 
@@ -252,7 +280,7 @@
 - [sudoevolve/EUI-NEO](<https://github.com/sudoevolve/EUI-NEO>) — 跨平台高性能 C++17 GPUI 框架。（C++ · ★ 2,129）
 - [Open-Power-Electronics/OpenPE](<https://github.com/Open-Power-Electronics/OpenPE>) — 面向电力电子工程师的 AI-Native 工作台（EDA + Agent）。（TypeScript · ★ 574）
 
-## 影视音乐娱乐（15）
+## 影视音乐娱乐（16）
 
 - [guohuiyuan/go-music-dl](<https://github.com/guohuiyuan/go-music-dl>) — 全网音乐搜索下载工具，支持网易云/QQ/酷狗/B站等。（Go · ★ 7,507）
 - [margbug01/MyDouyin](<https://github.com/margbug01/MyDouyin>) — 开源原生抖音桌面客户端 & 红果短剧电脑版。（Go · ★ 4,789）
@@ -269,8 +297,9 @@
 - [tianxingleo/ACGTI](<https://github.com/tianxingleo/ACGTI>) — ACG 动漫人格测试（MBTI 风格）。（TypeScript · ★ 1,145）
 - [yisubox/gamge](<https://github.com/yisubox/gamge>) — 黄油/Galgame 资源网址整理。（★ 2,878）
 - [Teamper/JHS](<https://github.com/Teamper/JHS>) — JavDB/JavBus 浏览收藏增强脚本。（JavaScript · ★ 240）
+- [ingriddaleusag-dotcom/Koreplay](<https://github.com/ingriddaleusag-dotcom/Koreplay>) — Kotlin + Jetpack Compose 原生 Android 媒体播放器，兼容 TVBox 配置、按需插件与多端追剧同步。（Kotlin · ★ 704）
 
-## 网络与代理（11）
+## 网络与代理（14）
 
 - [concord-net/FlClash](<https://github.com/concord-net/FlClash>) — 基于 ClashMeta 的多平台代理客户端（简洁无广告）。（Dart · ★ 69,818）
 - [ultrasecurity/Storm-Breaker](<https://github.com/ultrasecurity/Storm-Breaker>) — 社工/钓鱼安全测试框架（页面克隆、MITM、会话窃取）。（HTML · ★ 6,617）
@@ -283,6 +312,9 @@
 - [pi-hole/pi-hole](<https://github.com/pi-hole/pi-hole>) — 全网 DNS 广告拦截（树莓派/服务器自建）。（Shell · ★ 62,788）
 - [apurvsinghgautam/robin](<https://github.com/apurvsinghgautam/robin>) — AI 驱动暗网 OSINT 工具。（Python · ★ 8,413）
 - [pass-with-high-score/blockads-android](<https://github.com/pass-with-high-score/blockads-android>) — Android 免 Root 系统级 DNS 去广告（本地 VPN）。（Kotlin · ★ 3,070）
+- [clash-verge-rev/clash-verge-rev](<https://github.com/clash-verge-rev/clash-verge-rev>) — 基于 Tauri 的 Windows/macOS/Linux 现代 GUI 代理客户端。（Rust · ★ 169,718）
+- [n0de-sudo/Perfect-Rules](<https://github.com/n0de-sudo/Perfect-Rules>) — V2rayN、Clash、Karing 等主流代理软件的完美分流规则源文件。（JavaScript · ★ 4,084）
+- [TG-Twilight/AWAvenue-Ads-Rule](<https://github.com/TG-Twilight/AWAvenue-Ads-Rule>) — 开源广告过滤器规则，适配 AdGuard/DNS/hosts/ClashMeta/QuantumultX 等。（Adblock Filter List · ★ 7,789）
 
 ## 资源清单与导航（11）
 
@@ -298,7 +330,7 @@
 - [996icu/996.ICU](<https://github.com/996icu/996.ICU>) — 996 工作制相关开源倡议仓库。（★ 277,220）
 - [Thysrael/Horizon](<https://github.com/Thysrael/Horizon>) — AI 新闻雷达，每日生成中英文简报。（Python · ★ 15,944）
 
-## 金融与副业（10）
+## 金融与副业（11）
 
 - [koala73/worldmonitor](<https://github.com/koala73/worldmonitor>) — 开源实时全球情报面板（地缘/冲突/航运/市场）。（TypeScript · ★ 95,027）
 - [Hithink-Tech-Org/Financial-API](<https://github.com/Hithink-Tech-Org/Financial-API>) — 同花顺官方 A 股行情/财务数据 API（支持 MCP/CLI/Python）。（HTML · ★ 5,865）
@@ -310,8 +342,9 @@
 - [Open-Dev-Society/OpenStock](<https://github.com/Open-Dev-Society/OpenStock>) — 开源免费股票行情与提醒平台。（TypeScript · ★ 22,532）
 - [ZhuLinsen/daily_stock_analysis](<https://github.com/ZhuLinsen/daily_stock_analysis>) — LLM 驱动多市场股票分析系统（行情/新闻/看板/推送）。（Python · ★ 77,383）
 - [nhovongoc0-max/trend-workbench](<https://github.com/nhovongoc0-max/trend-workbench>) — 本地趋势判断工作台：支持加密、美股、A 股与大宗商品的多周期看盘复盘。（TypeScript · ★ 628）
+- [google/meridian](<https://github.com/google/meridian>) — Google 开源营销组合建模（MMM）框架，评估渠道 ROI 与优化预算分配。（Python · ★ 2,328）
 
-## 生活与健康（10）
+## 生活与健康（11）
 
 - [QERSSD/HowToAvoidScams](<https://github.com/QERSSD/HowToAvoidScams>) — 人间防骗指南：470 篇骗局拆解+小游戏。（HTML · ★ 563）
 - [thetahealth/mirobody](<https://github.com/thetahealth/mirobody>) — 自托管个人健康档案（体检报告/可穿戴/基因），带 MCP。（Python · ★ 1,996）
@@ -323,21 +356,25 @@
 - [hasaneyldrm/exercises-dataset](<https://github.com/hasaneyldrm/exercises-dataset>) — 1324 个健身动作数据集（GIF/缩略图/肌群/器械/步骤）。（HTML · ★ 24,497）
 - [DuarteSantos8/openGym](<https://github.com/DuarteSantos8/openGym>) — 开源健身与自重训练记录 App（可自托管）。（JavaScript · ★ 26,775）
 - [eternity4719/HowToLiveBetter](<https://github.com/eternity4719/HowToLiveBetter>) — 高性价比人生指南：长寿防病、省钱理财、法律医保、婚育与技能，每条带成本与出处。（HTML · ★ 80,217）
+- [babybuddy/babybuddy](<https://github.com/babybuddy/babybuddy>) — 记录婴儿睡眠、喂奶、换尿布与趴卧时间的育儿助手。（Python · ★ 3,038）
 
-## 写作与内容创作（4）
+## 写作与内容创作（5）
 
 - [PenglongHuang/chinese-novelist-skill](<https://github.com/PenglongHuang/chinese-novelist-skill>) — AI 写小说 Skill，从零生成 10-50 章中文小说。（JavaScript · ★ 6,400）
 - [caelyreth/incipit](<https://github.com/caelyreth/incipit>) — 桌面端无障碍写作应用。（Go · ★ 374）
 - [SXP-Simon/Panache](<https://github.com/SXP-Simon/Panache>) — 手写页面设计导出工具（纸张、墨水、版式），带本地 MCP。（Rust · ★ 1,092）
 - [HisMax/RedInk](<https://github.com/HisMax/RedInk>) — 小红书图文一键生成（一句话题→文+图）。（Python · ★ 5,803）
+- [EthanYoQ/Pagekin](<https://github.com/EthanYoQ/Pagekin>) — 书童 Pagekin：免费 AI 小说写作软件，章节蓝图、人物时间线与伏笔追踪。（TypeScript · ★ 4,198）
 
-## 中医玄学与情感（3）
+## 中医玄学与情感（5）
 
 - [Renhuai123/ziwei-doushu](<https://github.com/Renhuai123/ziwei-doushu>) — 紫微斗数开源排盘引擎（倪海厦体系/四化/古籍）。（TypeScript · ★ 21,375）
 - [jangviktor-web/nihaixia](<https://github.com/jangviktor-web/nihaixia>) — 倪海厦视角的中医 Agent Skill（伤寒论/医案/经方）。（Python · ★ 4,561）
 - [shengjidaguai-china/goutoujunshi](<https://github.com/shengjidaguai-china/goutoujunshi>) — 恋爱军师 Codex Skill（先接情绪再给关系策略）。（Python · ★ 10,832）
 
 ---
+- [nyosegawa/muse-talk](<https://github.com/nyosegawa/muse-talk>) — 让 Muse 给自己的角色和声音搭一个可对话空间的 Skill。（TypeScript · ★ 491）
+- [ihong-he/ai-couple-space](<https://github.com/ihong-he/ai-couple-space>) — 基于 Muse 搭建的赛博女友系统，数据实时同步，有完整的人际圈。（★ 143）
 
 ## 怎么在 GitHub 里查看
 
